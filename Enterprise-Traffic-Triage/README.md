@@ -48,7 +48,8 @@ Below is the packet analysis interface verifying client MAC structure and direct
 
 ### User Account 
 Below is the user account of the asset/ computer / device that has been compromised 
-./screenshots/user account.png
+
+(./screenshots/user account.png)
 
 ### Remediation Workflow Actions
 **Immediate Host Isolation: Physically or logically disconnect the endpoint asset 10.2.28.88 from the 10.2.28.0/24 network segment to halt further C2 communication     potential horizontal lateral movement.
